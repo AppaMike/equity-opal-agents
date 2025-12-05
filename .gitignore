@@ -1,0 +1,21 @@
+# Ignore Python environment & cache
+backend/.env
+backend/.venv/
+backend/venv/
+**/__pycache__/
+*.pyc
+
+# Ignore Node build files
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Global
+.env
+*.env
+.DS_Store
+Thumbs.db
+
+# OS / Editor
+.vscode/
+*.log
